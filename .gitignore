@@ -1,0 +1,25 @@
+# ===== Segurança: NUNCA versionar chaves / segredos =====
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.pub
+.env
+.env.*
+secrets.*
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Editores / IDEs =====
+.vscode/
+.idea/
+*.swp
+*~
+
+# ===== Logs e temporários =====
+*.log
+tmp/
+temp/
